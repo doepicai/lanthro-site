@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lanthro: философия в мини-играх · Philosophy in mini-games</title>
-<meta name="description" content="Lanthro превращает 2500 лет философии в 77 казуальных мини-игр: парадоксы, диалоги, Вики мыслителей, Арсенал идей и словарь. Android, скоро Windows, macOS и iOS.">
+<meta name="description" content="Lanthro превращает 2500 лет философии в 77 казуальных мини-игр: Театр мысли с анимированными мысленными экспериментами, парадоксы, диалоги, Вики мыслителей и Арсенал идей. Android и Windows.">
 <link rel="canonical" href="https://lanthro.doepic.ai/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lanthro.doepic.ai/">
@@ -236,7 +236,7 @@ footer a{display:inline-block;margin:0 9px}
 const REPO="doepicai/lanthro-site";
 const OS=[
  {id:"android",name:"Android",file:"Lanthro-android.apk",req:"Android 5+ · APK"},
- {id:"windows",name:"Windows",file:"Lanthro-windows-x64.zip",req:"Windows 10/11 · x64",soon:true},
+ {id:"windows",name:"Windows",file:"Lanthro-windows-x64.zip",req:"Windows 10/11 · x64"},
  {id:"macos",name:"macOS",file:"Lanthro-macos.dmg",req:"macOS · Universal",soon:true},
  {id:"ios",name:"iOS",file:"Lanthro-ios.ipa",req:"iOS 13+",soon:true}
 ];
@@ -261,19 +261,19 @@ ru:{n_try:"Попробовать",n_screens:"Экраны",n_course:"Курс",
  k_why:"Зачем",why_h:"Мысль как игра, а не скучный конспект",why_p:"Вместо сухих дат — живые парадоксы Зенона, споры на агоре, этические развилки и дуэли с боссами. Механика каждой мини-игры устроена так, чтобы вы прожили идею на практике.",
  why:["Механика раскрывает концепцию","3 режима реиграбельности","Философский Компас","Спокойный режим без таймера"],
  k_feat:"Как это устроено",feat_h:"Играете, а идеи складываются в систему",feat_p:"Два крыла — «История философии» и «Разделы философии» — связаны общим словарём, Вики и Арсеналом.",
- feats:[["games","77 мини-игр и 26 механик","Весы этики, шаг Зенона, сократический диалог, вагонетка, хронология, дуэли и босс-медли."],["wiki","Вики мыслителей","45 великих философов в стиле digital painting: биографии, ключевые идеи, цитаты и связи."],["arsenal","Арсенал и Компас","Ваши ответы формируют профиль на Компасе взглядов, а открытые идеи работают в дуэлях."],["lantern","Словарь открыт сразу","Все термины доступны с первого дня, а умные повторения возвращают понятия до того, как они забудутся."]],
+ feats:[["theater","Новое: Театр мысли","Корабль Тесея, Ахиллес и черепаха, вагонетка, пещера Платона, китайская комната и мозг в колбе — короткие анимированные спектакли, где вы делаете ставки на поворотах сюжета."],["games","77 мини-игр и 27 механик","Весы этики, шаг Зенона, сократический диалог, вагонетка, хронология, дуэли и босс-медли."],["wiki","Вики мыслителей","45 великих философов в стиле digital painting: биографии, ключевые идеи, цитаты и связи."],["arsenal","Арсенал и Компас","Ваши ответы формируют профиль на Компасе взглядов, а открытые идеи работают в дуэлях."]],
  k_try:"Прямо здесь",try_h:"Проверьте философскую интуицию",try_p:"Четыре короткие загадки из разных эпох. Выберите ответ — и посмотрите, как на него смотрят мыслители.",
  k_screens:"Экраны",screens_h:"Так выглядит игра",screens_p:"Настоящие снимки экранов приложения.",
  shots:{home:"Главная",path:"Два крыла",unit:"Карта темы",feed:"Мини-игра",wiki:"Вики мыслителей",glossary:"Словарь",hero:"Герой и Компас"},
  k_course:"Курс",course_h:"20 залов мысли",course_p:"Идите хронологически по Истории философии или прыгайте сразу в интересующий раздел: логику, этику, сознание, науку.",
  wings:{history:"Крыло I · История философии",problems:"Крыло II · Разделы философии"},topics:"тем",
- k_dl:"Скачать",dl_h:"Сначала на Android, скоро везде",dl_sub:"Прогресс хранится локально на устройстве. Сейчас доступен релиз для Android; сборки для Windows, macOS и iOS появятся позже.",ver:"Версия",soon:"Скоро",notes:"Что нового и файлы выпуска →",get:"Скачать",mine:"ваша система",
+ k_dl:"Скачать",dl_h:"Android и Windows, скоро везде",dl_sub:"Прогресс хранится локально на устройстве. Сейчас доступны Android и Windows; сборки для macOS и iOS появятся позже.",ver:"Версия",soon:"Скоро",notes:"Что нового и файлы выпуска →",get:"Скачать",mine:"ваша система",
  steps:{android:[["Скачайте APK","Откройте эту страницу на телефоне Android и нажмите «Скачать»."],["Разрешите установку","Система спросит разрешение на установку из браузера — подтвердите для этого файла."],["Откройте врата вопросов","Запустите Lanthro и выберите первый урок или ежедневный сундук."]],
-  windows:[["Скоро релиз","Десктопная сборка для Windows 10/11 (x64) готовится к публикации."],["Запуск без установки","Будет доступна в виде портативного ZIP-архива."],["Удобно на большом экране","Все 77 мини-игр, Вики и Арсенал адаптированы под мышь и клавиатуру."]],
+  windows:[["Скачайте ZIP","Портативная сборка для Windows 10/11 (x64), установка не нужна."],["Распакуйте и запустите","Откройте папку и запустите lanthro.exe. Если Windows SmartScreen спросит — «Подробнее» → «Выполнить в любом случае»."],["Удобно на большом экране","Все 77 мини-игр, Вики и Арсенал адаптированы под мышь и клавиатуру."]],
   macos:[["Скоро релиз","Сборка для macOS (Apple Silicon и Intel) запланирована следующим этапом."],["Нативное приложение","Плавная графика и офлайн-доступ ко всем залам и Вики."],["Синхронный контент","Тот же полный курс из 20 залов и 77 мини-игр."]],
   ios:[["Скоро релиз","Версия для iPhone и iPad находится в планах после стабилизации мобильного релиза."],["Офлайн-курс","Все мини-игры и портреты будут встроены прямо в приложение."],["Следите за обновлениями","Анонс выйдет на главной doepic.ai и в Instagram @doepic.ai."]]},
  k_faq:"Вопросы",faq_h:"Коротко о главном",
- faq:[["Это бесплатно?","Да. В Lanthro нет рекламы, подписок, встроенных покупок и обязательной регистрации."],["Нужен ли интернет?","Нет. Все 20 залов, 77 мини-игр, словарь и 45 портретов Вики уже внутри приложения."],["Можно ли играть без таймера и спешки?","Да. В настройках есть «Спокойный режим» — он отключает таймеры в испытаниях."],["На каком языке игра?","Сейчас интерфейс и весь курс на русском языке. Позже добавим английскую локализацию и сборки для Windows, macOS и iOS."],["Где хранится прогресс?","Только на вашем устройстве — никаких трекеров и облачных аккаунтов."]],
+ faq:[["Это бесплатно?","Да. В Lanthro нет рекламы, подписок, встроенных покупок и обязательной регистрации."],["Нужен ли интернет?","Нет. Все 20 залов, 77 мини-игр, словарь и 45 портретов Вики уже внутри приложения."],["Можно ли играть без таймера и спешки?","Да. В настройках есть «Спокойный режим» — он отключает таймеры в испытаниях."],["На каком языке игра?","Сейчас интерфейс и весь курс на русском языке. Позже добавим английскую локализацию и сборки для macOS и iOS."],["Где хранится прогресс?","Только на вашем устройстве — никаких трекеров и облачных аккаунтов."]],
  oss_top:"Бесплатно · Open-source",oss_go:"Поддержать →",k_don:"Поддержка",don_h:"Поддержать проект",don_p:"Lanthro бесплатный, с открытым кодом и без рекламы. Если игра понравилась, можно поддержать развитие.",copy:"Копировать",copied:"Готово",copy_err:"Ошибка",
  foot:"философия в мини-играх",up:"Наверх ↑"},
 en:{n_try:"Try it",n_screens:"Screens",n_course:"Course",n_dl:"Download",n_faq:"FAQ",
@@ -285,19 +285,19 @@ en:{n_try:"Try it",n_screens:"Screens",n_course:"Course",n_dl:"Download",n_faq:"
  k_why:"Why",why_h:"Ideas as mechanics, not dry notes",why_p:"Instead of memorizing dates, you live through Zeno's paradoxes, debate in the Agora, pull trolley levers, and duel boss thinkers.",
  why:["Mechanics embody concepts","3 replay modes","Philosophical Compass","Calm mode without timers"],
  k_feat:"How it works",feat_h:"You play, big ideas stick",feat_p:"Two wings — History of Philosophy and Branches of Philosophy — connected by a shared glossary, Wiki, and Arsenal.",
- feats:[["games","77 games, 26 mechanics","Ethical scales, Zeno's steps, Socratic dialogues, trolley forks, timelines, and boss medleys."],["wiki","Thinkers Wiki","45 great philosophers painted in digital-painting style with key ideas, quotes, and links."],["arsenal","Arsenal & Compass","Your choices shape your Philosophical Compass while unlocked ideas power your duels."],["lantern","Open Glossary","Every term is unlocked from day one, and spaced repetition brings concepts back before you forget."]],
+ feats:[["theater","New: Theater of Thought","Ship of Theseus, Achilles and the tortoise, the trolley, Plato's cave, the Chinese room and the brain in a vat — short animated plays where you bet on every plot twist."],["games","77 games, 27 mechanics","Ethical scales, Zeno's steps, Socratic dialogues, trolley forks, timelines, and boss medleys."],["wiki","Thinkers Wiki","45 great philosophers painted in digital-painting style with key ideas, quotes, and links."],["arsenal","Arsenal & Compass","Your choices shape your Philosophical Compass while unlocked ideas power your duels."]],
  k_try:"Right here",try_h:"Test your philosophical intuition",try_p:"Four quick thought experiments across eras. Pick an answer to reveal the philosophical insight.",
  k_screens:"Screens",screens_h:"A look inside",screens_p:"Real screenshots from the app (currently in Russian).",
  shots:{home:"Home",path:"Two wings",unit:"Topic map",feed:"Mini-game",wiki:"Thinkers Wiki",glossary:"Glossary",hero:"Hero & Compass"},
  k_course:"Course",course_h:"20 halls of thought",course_p:"Follow the chronological History wing or jump straight into Branches: logic, ethics, mind, science, and more.",
  wings:{history:"Wing I · History of Philosophy",problems:"Wing II · Branches of Philosophy"},topics:"topics",
- k_dl:"Download",dl_h:"Android first, desktop & iOS next",dl_sub:"Progress stays locally on your device. Android APK is available now; Windows, macOS, and iOS builds are coming soon.",ver:"Version",soon:"Coming soon",notes:"Release notes and files →",get:"Download",mine:"your system",
+ k_dl:"Download",dl_h:"Android and Windows, more soon",dl_sub:"Progress stays locally on your device. Android and Windows builds are available now; macOS and iOS are coming soon.",ver:"Version",soon:"Coming soon",notes:"Release notes and files →",get:"Download",mine:"your system",
  steps:{android:[["Download the APK","Open this page on your Android phone and tap Download."],["Allow installation","Confirm browser install permission when Android prompts."],["Start playing","Open Lanthro and jump into your first hall or daily chest."]],
-  windows:[["Coming soon","The Windows 10/11 (x64) desktop build is scheduled next."],["Portable archive","Will ship as a standalone ZIP archive."],["Full mouse & keyboard","All 77 mini-games, Wiki, and Arsenal adapted for desktop."]],
+  windows:[["Download the ZIP","Portable build for Windows 10/11 (x64), no installer needed."],["Unzip and run","Open the folder and run lanthro.exe. If SmartScreen asks, choose More info → Run anyway."],["Full mouse & keyboard","All 77 mini-games, Wiki, and Arsenal adapted for desktop."]],
   macos:[["Coming soon","The macOS build (Apple Silicon & Intel) is planned next."],["Native experience","Smooth artwork and full offline access."],["Complete course","All 20 halls and 77 mini-games included."]],
   ios:[["Coming soon","iPhone and iPad support will follow after Android stabilization."],["Offline library","All mini-games and digital paintings bundled inside."],["Stay tuned","Updates will appear on doepic.ai and @doepic.ai on Instagram."]]},
  k_faq:"FAQ",faq_h:"Good to know",
- faq:[["Is it free?","Yes. No ads, no subscriptions, and no sign-ups."],["Do I need an internet connection?","No. All 20 halls, 77 mini-games, glossary, and 45 Wiki portraits work offline."],["Can I play without timers?","Yes. Calm mode in settings disables countdown timers."],["What language is the app in?","The app interface and course are currently in Russian. English localization and Windows/macOS/iOS builds are planned next."],["Where is my progress stored?","Locally on your device only — zero trackers or cloud accounts."]],
+ faq:[["Is it free?","Yes. No ads, no subscriptions, and no sign-ups."],["Do I need an internet connection?","No. All 20 halls, 77 mini-games, glossary, and 45 Wiki portraits work offline."],["Can I play without timers?","Yes. Calm mode in settings disables countdown timers."],["What language is the app in?","The app interface and course are currently in Russian. English localization and macOS/iOS builds are planned next."],["Where is my progress stored?","Locally on your device only — zero trackers or cloud accounts."]],
  oss_top:"Free · Open-source",oss_go:"Donate →",k_don:"Support",don_h:"Support the project",don_p:"Lanthro is free, open-source, and ad-free. If you enjoyed the game, you can support its development.",copy:"Copy",copied:"Copied",copy_err:"Failed",
  foot:"philosophy in mini-games",up:"Back to top ↑"}};
 
